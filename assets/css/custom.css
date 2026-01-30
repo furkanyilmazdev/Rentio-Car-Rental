@@ -1,0 +1,104 @@
+/*
+Custom Css
+*/
+/* Kutuların üzerine gelince yukarı kalksın */
+.hover-effect {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-effect:hover {
+    transform: translateY(-10px); /* 10px yukarı */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2) !important; /* Gölge artır */
+    cursor: pointer;
+}
+/* 1. Tüm Kartlar Eşit Boyda Olsun */
+.card {
+    height: 100%; /* Kartın boyunu ebeveynine eşitle */
+    border-radius: 10px; /* Köşeleri yumuşat */
+    overflow: hidden; /* Dışarı taşanları gizle */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animasyon */
+}
+
+/* 2. Kartların Üzerine Gelince Hafif Havalansın (Hover Effect) */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+/* 3. RESİM DÜZELTME (EN ÖNEMLİ KISIM) */
+/* Kartın içindeki resim alanı sabit yükseklikte olsun */
+.card-img-top-wrapper {
+    height: 220px; /* Resim yüksekliği sabit 220px */
+    width: 100%;
+    background-color: #f8f9fa; /* Resim yoksa gri zemin */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Resmin kendisi alanı doldursun ama bozulmasın (CROP) */
+.card-img-top-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Resmi sündürmez, ortalayarak kırpar! */
+    object-position: center;
+}
+
+/* Buton Büyüme Efekti */
+.hover-scale { transition: transform 0.3s ease; }
+.hover-scale:hover { transform: scale(1.1); }
+
+/* Zıplayan Ok Animasyonu */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-10px);}
+    60% {transform: translateY(-5px);}
+}
+.animate-bounce { animation: bounce 2s infinite; }
+
+/* PRELOADER STİLLERİ */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #111; /* Arka plan rengi (Koyu siyah) */
+    z-index: 99999; /* Her şeyin en üstünde olsun */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease; /* Kaybolurken yumuşak geçiş */
+}
+
+.loader {
+    border: 5px solid #333; /* Çemberin sönük kısmı */
+    border-top: 5px solid #25d366; /* Çemberin dönen parlak kısmı (WhatsApp yeşili ile uyumlu) */
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* MÜŞTERİ YORUMLARI KARTLARI */
+.glass-card {
+    background: #ffffff;
+    transition: all 0.3s ease;
+    border-radius: 15px;
+}
+
+.glass-card:hover {
+    transform: translateY(-10px); /* Üzerine gelince yukarı zıplar */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important; /* Gölgesi artar */
+}
+
+/* Yorum yapanların resimleri */
+.glass-card img {
+    object-fit: cover;
+}
