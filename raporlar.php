@@ -34,10 +34,12 @@ foreach ($marka_data as $row) { $lbl_marka[] = $row['brand_name']; $dat_marka[] 
     .kpi-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
     .kpi-icon { position: absolute; right: 15px; bottom: 15px; font-size: 3.5rem; opacity: 0.3; }
     
-    .bg-gradient-1 { background: linear-gradient(135deg, #6366F1, #4F46E5); }
-    .bg-gradient-2 { background: linear-gradient(135deg, #F59E0B, #D97706); }
-    .bg-gradient-3 { background: linear-gradient(135deg, #0F172A, #1E293B); }
-    .bg-gradient-4 { background: linear-gradient(135deg, #EC4899, #BE185D); }
+    .bg-gradient-1 { background: linear-gradient(135deg, #E9D7A8, #C9A55C 55%, #8C6A2E); color: #0B0B0D; }
+    .bg-gradient-1 .text-white-50 { color: rgba(11, 11, 13, 0.65) !important; }
+    .kpi-card { border-top: 2px solid #C9A55C !important; }
+    .bg-gradient-2 { background: linear-gradient(135deg, #7A2236, #4A1420); }
+    .bg-gradient-3 { background: linear-gradient(135deg, #0B0B0D, #2A2A30); }
+    .bg-gradient-4 { background: linear-gradient(135deg, #3A3A42, #17171B); }
 
     .chart-card { border: none; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); background: #fff; }
     
@@ -45,7 +47,7 @@ foreach ($marka_data as $row) { $lbl_marka[] = $row['brand_name']; $dat_marka[] 
         background: #fff; border-radius: 16px; padding: 25px; height: 100%;
         border: 1px solid #f0f0f0; transition: all 0.3s ease; position: relative; overflow: hidden;
     }
-    .tech-box:hover { transform: translateY(-8px); box-shadow: 0 15px 30px rgba(0,0,0,0.08); border-color: #198754; }
+    .tech-box:hover { transform: translateY(-8px); box-shadow: 0 15px 30px rgba(0,0,0,0.08); border-color: #C9A55C; }
     .tech-header { display: flex; align-items: center; margin-bottom: 15px; }
     .tech-icon-circle {
         width: 50px; height: 50px; border-radius: 12px;
@@ -68,7 +70,7 @@ foreach ($marka_data as $row) { $lbl_marka[] = $row['brand_name']; $dat_marka[] 
 <div class="container py-5">
     <div class="row mb-4">
         <div class="col-12">
-            <h2 class="fw-bold text-dark"><i class="fas fa-chart-line text-success me-2"></i>Rentio Raporlama & Altyapı</h2>
+            <h2 class="fw-bold text-dark"><i class="fas fa-chart-line text-success me-2"></i>Aurevia Raporlama & Altyapı</h2>
             <p class="text-muted">Sistem verileri ve kullanılan teknolojik mimari detayları.</p>
         </div>
     </div>
@@ -96,7 +98,7 @@ foreach ($marka_data as $row) { $lbl_marka[] = $row['brand_name']; $dat_marka[] 
                 </div>
             </div>
             <div class="col-lg-6 ps-lg-5" data-aos="fade-left">
-                <h2 class="fw-bold mb-3">Rentio <span class="text-success">Proje Raporu</span></h2>
+                <h2 class="fw-bold mb-3">Aurevia <span class="text-success">Proje Raporu</span></h2>
                 <p class="text-secondary lead">Bu proje, modern web teknolojileri kullanılarak geliştirilmiş, ölçeklenebilir bir B2C araç kiralama platformudur.</p>
                 
                 <div class="small mt-3">
@@ -110,7 +112,7 @@ foreach ($marka_data as $row) { $lbl_marka[] = $row['brand_name']; $dat_marka[] 
                         <strong>Template Referansı:</strong> <br>
                         Bu projenin arayüz tasarımı için 
                         <a href="https://templatemo.com/tm-559-zay-shop" target="_blank" class="text-success text-decoration-none fw-bold">TemplateMo</a> 
-                        tarafından sunulan Zay Shop profesyonel şablon baz alınarak Rentio kimliğine uyarlanmıştır.
+                        tarafından sunulan Zay Shop profesyonel şablon baz alınarak Aurevia kimliğine uyarlanmıştır.
                     </p>
                 </div>
             </div>
@@ -132,7 +134,7 @@ foreach ($marka_data as $row) { $lbl_marka[] = $row['brand_name']; $dat_marka[] 
                     <div class="ratio ratio-16x9">
                         <iframe 
                             src="https://www.youtube.com/embed/rB-1qoq6HJ0?rel=0" 
-                            title="Rentio Proje Sunumu" 
+                            title="Aurevia Proje Sunumu" 
                             allowfullscreen>
                         </iframe>
                     </div>
@@ -146,7 +148,7 @@ foreach ($marka_data as $row) { $lbl_marka[] = $row['brand_name']; $dat_marka[] 
     <div class="container">
         <div class="text-center mb-5">
             <h3 class="fw-bold">🚀 Sistem Altyapısında Kullanılan Araçlar</h3>
-            <p class="text-muted">Uçtan uca Rentio'yu güçlendiren kütüphaneler</p>
+            <p class="text-muted">Uçtan uca Aurevia'yı güçlendiren kütüphaneler</p>
         </div>
 
         <div class="row g-4">
@@ -171,7 +173,7 @@ foreach ($marka_data as $row) { $lbl_marka[] = $row['brand_name']; $dat_marka[] 
             <div class="col-md-4" data-aos="fade-up">
                 <div class="tech-box">
                     <div class="tech-header"><div class="tech-icon-circle icon-bg-blue"><i class="fas fa-sync-alt"></i></div><div><h6 class="fw-bold mb-0">AJAX</h6><small class="text-info fw-bold">Asenkron Veri</small></div></div>
-                    <p class="desc-text">Rentio'nun statik bir web sitesi gibi değil, modern bir web uygulaması gibi davranmasını sağlayan en önemli teknolojidir. Bu yapı, projenin "Hız" ve "Modern Tasarım" vizyonunu teknik olarak desteklemektedir.</p>
+                    <p class="desc-text">Aurevia'nın statik bir web sitesi gibi değil, modern bir web uygulaması gibi davranmasını sağlayan en önemli teknolojidir. Bu yapı, projenin "Hız" ve "Modern Tasarım" vizyonunu teknik olarak desteklemektedir.</p>
                 </div>
             </div>
             <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
@@ -214,15 +216,15 @@ foreach ($marka_data as $row) { $lbl_marka[] = $row['brand_name']; $dat_marka[] 
 document.addEventListener("DOMContentLoaded", function() {
     const ctxYakit = document.getElementById('chartYakit');
     if(ctxYakit) {
-        new Chart(ctxYakit, { type: 'doughnut', data: { labels: <?= json_encode($lbl_yakit) ?>, datasets: [{ data: <?= json_encode($dat_yakit) ?>, backgroundColor: ['#4F46E5', '#F59E0B', '#0F172A', '#E2E8F0'], borderWidth: 0 }] }, options: { responsive: true, plugins: { legend: { position: 'bottom', labels: { usePointStyle: true } } }, cutout: '70%' } });
+        new Chart(ctxYakit, { type: 'doughnut', data: { labels: <?= json_encode($lbl_yakit) ?>, datasets: [{ data: <?= json_encode($dat_yakit) ?>, backgroundColor: ['#C9A55C', '#0B0B0D', '#5C1A28', '#E9D7A8'], borderWidth: 0 }] }, options: { responsive: true, plugins: { legend: { position: 'bottom', labels: { usePointStyle: true } } }, cutout: '70%' } });
     }
     const ctxVites = document.getElementById('chartVites');
     if(ctxVites) {
-        new Chart(ctxVites, { type: 'pie', data: { labels: <?= json_encode($lbl_vites) ?>, datasets: [{ data: <?= json_encode($dat_vites) ?>, backgroundColor: ['#6366F1', '#FBBF24', '#1E293B'], borderWidth: 0 }] }, options: { responsive: true, plugins: { legend: { position: 'bottom', labels: { usePointStyle: true } } } } });
+        new Chart(ctxVites, { type: 'pie', data: { labels: <?= json_encode($lbl_vites) ?>, datasets: [{ data: <?= json_encode($dat_vites) ?>, backgroundColor: ['#C9A55C', '#5C1A28', '#17171B'], borderWidth: 0 }] }, options: { responsive: true, plugins: { legend: { position: 'bottom', labels: { usePointStyle: true } } } } });
     }
     const ctxMarka = document.getElementById('chartMarka');
     if(ctxMarka) {
-        new Chart(ctxMarka, { type: 'bar', data: { labels: <?= json_encode($lbl_marka) ?>, datasets: [{ label: 'Adet', data: <?= json_encode($dat_marka) ?>, backgroundColor: '#4F46E5', borderRadius: 5, barThickness: 20 }] }, options: { responsive: true, maintainAspectRatio: false, scales: { y: { beginAtZero: true, grid: { display: false } }, x: { grid: { display: false } } }, plugins: { legend: { display: false } } } });
+        new Chart(ctxMarka, { type: 'bar', data: { labels: <?= json_encode($lbl_marka) ?>, datasets: [{ label: 'Adet', data: <?= json_encode($dat_marka) ?>, backgroundColor: '#C9A55C', hoverBackgroundColor: '#0B0B0D', borderRadius: 8, barThickness: 20 }] }, options: { responsive: true, maintainAspectRatio: false, scales: { y: { beginAtZero: true, grid: { display: false } }, x: { grid: { display: false } } }, plugins: { legend: { display: false } } } });
     }
 });
 </script>

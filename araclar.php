@@ -39,6 +39,11 @@ $brands = $stmt_brands->fetchAll();
 
 <script>
 $(document).ready(function() {
+
+    // Metni HTML içine güvenle yazmak için
+    function esc(s) {
+        return String(s ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+    }
     
     // 1. Fonksiyon: Araçları Getir ve Ekrana Bas
     function araclariGetir(markaId) {
@@ -72,8 +77,14 @@ $(document).ready(function() {
                                 <div class="card h-100 shadow-sm border-0">
                                     
                                     <div class="card-img-top-wrapper">
-                                        <img src="${resimYolu}" alt="${arac.model}" 
-                                             onerror="this.src='https://via.placeholder.com/400x250?text=Resim+Yok';">
+                                        <img src="${resimYolu}" alt="${esc(arac.model)}" 
+                                             onerror="this.src='assets/uploads/default.jpg';">
+                                        <button type="button" class="compare-toggle"
+                                                data-compare-id="${esc(arac.id)}"
+                                                data-compare-name="${esc(arac.brand_name + ' ' + arac.model)}"
+                                                data-compare-img="${esc(resimYolu)}">
+                                            <i class="fas fa-balance-scale"></i> <span class="compare-label">Karşılaştır</span>
+                                        </button>
                                     </div>
                                     
                                     <div class="card-body d-flex flex-column">
@@ -101,6 +112,8 @@ $(document).ready(function() {
                         // Listeye ekle
                         $('#arac-listesi').append(kartHTML);
                     });
+                    // Karşılaştır butonlarının seçili durumunu güncelle
+                    if (window.AureviaCompare) window.AureviaCompare.refresh();
                 } else {
                     $('#arac-listesi').html('<div class="alert alert-warning col-12 text-center">Bu markaya ait araç bulunamadı.</div>');
                 }

@@ -2,7 +2,11 @@
 // Hata ayıklama: Sorun yaşarsan hatayı görmek için burayı 1 yapabilirsin
 ini_set('display_errors', 0); 
 
-if ($_SERVER['HTTP_HOST'] == 'localhost') {
+// Yerel geliştirme: localhost, localhost:8000, 127.0.0.1 vb.
+$host_header = $_SERVER['HTTP_HOST'] ?? 'localhost';
+$is_local = (bool) preg_match('/^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/', $host_header);
+
+if ($is_local) {
     // SENİN BİLGİSAYARIN (Localhost) AYARLARI
     $host = 'localhost';
     $db   = 'rentacar_db'; // Localdeki veritabanı adın
